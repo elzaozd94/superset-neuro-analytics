@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<title>Мой кастомный виджет</title>
+<style>
+  /* Ваши стили */
+  body {
+    font-family: Arial, sans-serif;
+    padding: 10px;
+    background-color: #f0f0f0;
+  }
+  button {
+    padding: 8px 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  #output {
+    margin-top: 10px;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+<h3>Мой кастомный виджет</h3>
+<button id="myBtn">Нажми меня</button>
+<div id="output"></div>
+
+<script>
+document.getElementById('myBtn').addEventListener('click', () => {
+  document.getElementById('output').textContent = 'Кнопка нажата!';
+});
+</script>
+</body>
+</html>
